@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:22:21.396Z",
+  "generated_at": "2026-12-02T02:49:06.060Z",
   "user": {
     "login": "Yuh302331-ctrl",
     "public_repos": 5,
@@ -8,12 +8,12 @@
   },
   "repos": [
     {
-      "name": "yuh302331-ctrl.github.io",
-      "description": "Personal homepage powered by GitHub Pages",
-      "language": "C#",
-      "html_url": "https://github.com/Yuh302331-ctrl/yuh302331-ctrl.github.io",
+      "name": "agenttrueup",
+      "description": "Trust, but reconcile - verify what your AI coding agent said against what your filesystem actually shows. Local, read-only, zero dependencies.",
+      "language": "Python",
+      "html_url": "https://github.com/Yuh302331-ctrl/agenttrueup",
       "stargazers_count": 0,
-      "pushed_at": "2026-11-30T08:34:37Z",
+      "pushed_at": "2026-12-01T06:12:44Z",
       "archived": false,
       "fork": false
     },
@@ -23,17 +23,17 @@
       "language": "Python",
       "html_url": "https://github.com/Yuh302331-ctrl/redhand",
       "stargazers_count": 0,
-      "pushed_at": "2026-11-23T11:29:49Z",
+      "pushed_at": "2026-12-01T05:59:20Z",
       "archived": false,
       "fork": false
     },
     {
-      "name": "agenttrueup",
-      "description": "Trust, but reconcile - verify what your AI coding agent said against what your filesystem actually shows. Local, read-only, zero dependencies.",
-      "language": "Python",
-      "html_url": "https://github.com/Yuh302331-ctrl/agenttrueup",
+      "name": "yuh302331-ctrl.github.io",
+      "description": "Personal homepage powered by GitHub Pages",
+      "language": "C#",
+      "html_url": "https://github.com/Yuh302331-ctrl/yuh302331-ctrl.github.io",
       "stargazers_count": 0,
-      "pushed_at": "2026-11-23T11:22:49Z",
+      "pushed_at": "2026-12-01T02:22:22Z",
       "archived": false,
       "fork": false
     },
